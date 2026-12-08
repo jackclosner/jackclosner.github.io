@@ -4,12 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Jack Closner | Official Website</title>
-    <meta name="description" content="Jack Closner's personal portfolio highlighting outdoor adventures, catches, endurance cycling, and Trail Life scout achievements.">
+    <meta name="description" content="Jack Closner's official website featuring his ASE Entry-Level Automobile Maintenance and Light Repair certification, 2013 Toyota Camry, outdoor adventures, animal catches, endurance cycling, and travels.">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Bungee&family=Inter:wght@400;700;900&display=swap');
-        
+
         body {
             font-family: 'Inter', sans-serif;
             scroll-behavior: smooth;
@@ -17,15 +17,20 @@
         .heading-font {
             font-family: 'Bungee', cursive;
         }
+        .hero-title {
+            font-size: clamp(2.5rem, 1.5rem + 4.5vw, 5.5rem);
+        }
         .bg-orange-gradient {
             background: linear-gradient(135deg, #f97316 0%, #fb923c 100%);
         }
+        .card-hover {
+            transition: transform 0.3s ease;
+        }
         .card-hover:hover {
             transform: translateY(-5px);
-            transition: all 0.3s ease;
         }
         .text-shadow {
-            text-shadow: 2px 2px 0px rgba(0,0,0,0.1);
+            text-shadow: 2px 2px 0px rgba(0,0,0,0.12);
         }
     </style>
 </head>
@@ -36,12 +41,15 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-16 items-center">
                 <div class="flex-shrink-0 flex items-center">
-                    <span class="heading-font text-2xl text-orange-600 tracking-tighter italic">JACK CLOSNER</span>
+                    <a href="#" class="heading-font text-2xl text-orange-600 tracking-tighter italic">JACK CLOSNER</a>
                 </div>
-                <div class="hidden md:block space-x-8">
+                <div class="hidden md:flex items-center space-x-6 lg:space-x-8">
+                    <a href="#certification" class="font-bold text-blue-900 hover:text-orange-500">ASE Certified</a>
+                    <a href="#car" class="font-bold text-gray-700 hover:text-orange-500">My Car</a>
                     <a href="#about" class="font-bold text-gray-700 hover:text-orange-500">Bio</a>
                     <a href="#animals" class="font-bold text-gray-700 hover:text-orange-500">Catches</a>
                     <a href="#active" class="font-bold text-gray-700 hover:text-orange-500">Active</a>
+                    <a href="#adventures" class="font-bold text-gray-700 hover:text-orange-500">Adventures</a>
                     <a href="#travel" class="font-bold text-gray-700 hover:text-orange-500">Travels</a>
                 </div>
             </div>
@@ -49,57 +57,150 @@
     </nav>
 
     <!-- Hero Section -->
-    <header class="bg-orange-gradient text-white py-24 px-4 text-center overflow-hidden relative">
+    <header class="bg-orange-gradient text-white py-20 md:py-24 px-4 text-center overflow-hidden relative">
         <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
             <svg width="100%" height="100%"><rect width="100%" height="100%" fill="url(#pattern-circles)" /></svg>
         </div>
-        <div class="relative z-10 max-w-4xl mx-auto">
-            <div class="inline-block bg-white text-orange-600 px-6 py-2 rounded-full text-md font-black mb-6 uppercase tracking-widest shadow-xl">
-                High School Senior @ Bryan Collegiate
+        <div class="relative z-10 max-w-5xl mx-auto">
+            <div class="inline-flex items-center gap-2 bg-blue-950 text-white px-6 py-2.5 rounded-full text-sm sm:text-base font-black mb-6 uppercase tracking-wider shadow-xl border-2 border-yellow-400">
+                <i class="fas fa-wrench text-yellow-400"></i>
+                <span>ASE Entry-Level Certified • Maintenance &amp; Light Repair</span>
             </div>
-            <h1 class="heading-font text-5xl md:text-8xl mb-6 leading-tight uppercase tracking-tighter text-shadow">Chasing Adventure & Catching Animals</h1>
-            <p class="text-xl md:text-3xl font-medium opacity-90 max-w-2xl mx-auto mb-10 italic">
-                From 20-mile bike rides to catching snakes in the creek, I'm always on the move.
+            <h1 class="heading-font hero-title mb-6 leading-tight uppercase tracking-tighter text-shadow">Turning Wrenches &amp; Chasing Adventure</h1>
+            <p class="text-xl md:text-2xl font-medium opacity-95 max-w-3xl mx-auto mb-10 italic">
+                Graduated and newly ASE Entry-Level Certified in Automobile Maintenance &amp; Light Repair—always on the move from under the hood to 20-mile bike rides and outdoor adventures.
             </p>
             <div class="flex flex-wrap justify-center gap-4">
-                <a href="#animals" class="bg-gray-900 text-white px-10 py-4 rounded-2xl font-black text-xl shadow-2xl hover:scale-105 transition-transform uppercase">The Catch List</a>
-                <a href="#active" class="bg-white text-orange-600 px-10 py-4 rounded-2xl font-black text-xl shadow-2xl hover:scale-105 transition-transform uppercase italic">Fast & Active</a>
+                <a href="#certification" class="bg-blue-950 text-white px-8 py-4 rounded-2xl font-black text-lg shadow-2xl hover:scale-105 transition-transform uppercase border-2 border-yellow-400">ASE Certification</a>
+                <a href="#car" class="bg-gray-900 text-white px-8 py-4 rounded-2xl font-black text-lg shadow-2xl hover:scale-105 transition-transform uppercase">My 2013 Camry</a>
+                <a href="#animals" class="bg-white text-orange-600 px-8 py-4 rounded-2xl font-black text-lg shadow-2xl hover:scale-105 transition-transform uppercase italic">The Catch List</a>
             </div>
         </div>
     </header>
 
-    <!-- Bio & School Section -->
-    <section id="about" class="py-24 bg-white">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid md:grid-cols-2 gap-16 items-center">
-                <div class="relative">
-                    <div class="absolute -top-10 -left-10 w-32 h-32 bg-orange-100 rounded-full z-0 opacity-50"></div>
-                    <div class="relative z-10 w-full aspect-[3/4] rounded-[50px] overflow-hidden shadow-2xl border-8 border-orange-500">
-                        <!-- Use object-top to prevent head being cut off -->
-                        <img src="assets/images/student_of_the_month.jpeg" alt="Student of the Month" class="w-full h-full object-cover object-top">
-                    </div>
-                    <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-3xl shadow-xl border-t-4 border-orange-500 max-w-[200px] z-20">
-                        <p class="heading-font text-orange-600 text-sm mb-1 uppercase">Achievement</p>
-                        <p class="font-bold text-gray-800 italic text-xs">Student of the Month @ BCHS</p>
+    <!-- ASE Certification Spotlight -->
+    <section id="certification" class="py-24 bg-slate-950 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center mb-14">
+                <div class="inline-flex items-center gap-2 bg-blue-900/60 border border-blue-400/50 text-blue-200 px-5 py-1.5 rounded-full text-xs sm:text-sm font-black uppercase tracking-widest mb-4">
+                    <i class="fas fa-award text-yellow-400"></i>
+                    <span>Industry-Validated Automotive Credential</span>
+                </div>
+                <h2 class="heading-font text-4xl sm:text-5xl text-white uppercase tracking-tight">ASE Entry-Level Certified</h2>
+                <p class="text-xl sm:text-2xl text-yellow-400 font-bold mt-3">Automobile Maintenance &amp; Light Repair (MLR)</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <!-- Default ASE Diploma Visual -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-3 sm:p-4 rounded-3xl shadow-2xl border-4 border-yellow-400/90">
+                        <div class="aspect-[1100/850] w-full overflow-hidden rounded-2xl bg-amber-50">
+                            <img src="assets/images/ase_mlr_diploma.svg" alt="ASE Entry-Level Certification Diploma in Automobile Maintenance and Light Repair for Jack Closner" width="1100" height="850" fetchpriority="high" class="w-full h-full object-contain block">
+                        </div>
                     </div>
                 </div>
+
+                <!-- Certification Details -->
+                <div class="lg:col-span-5 space-y-6">
+                    <h3 class="heading-font text-2xl sm:text-3xl text-orange-400 uppercase">Ready for the Shop</h3>
+                    <p class="text-lg leading-relaxed text-gray-300">
+                        I've graduated and earned my <strong>ASE Entry-Level Automobile Maintenance and Light Repair</strong> certification from the National Institute for Automotive Service Excellence—validating hands-on technical readiness across core automotive systems.
+                    </p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                        <div class="bg-slate-900 border border-blue-500/40 rounded-2xl px-4 py-3 flex items-center gap-3">
+                            <i class="fas fa-cogs text-yellow-400"></i>
+                            <span class="font-bold text-sm text-gray-100">Engine Systems</span>
+                        </div>
+                        <div class="bg-slate-900 border border-blue-500/40 rounded-2xl px-4 py-3 flex items-center gap-3">
+                            <i class="fas fa-compact-disc text-yellow-400"></i>
+                            <span class="font-bold text-sm text-gray-100">Brakes</span>
+                        </div>
+                        <div class="bg-slate-900 border border-blue-500/40 rounded-2xl px-4 py-3 flex items-center gap-3">
+                            <i class="fas fa-car-side text-yellow-400"></i>
+                            <span class="font-bold text-sm text-gray-100">Suspension &amp; Steering</span>
+                        </div>
+                        <div class="bg-slate-900 border border-blue-500/40 rounded-2xl px-4 py-3 flex items-center gap-3">
+                            <i class="fas fa-bolt text-yellow-400"></i>
+                            <span class="font-bold text-sm text-gray-100">Electrical &amp; Electronics</span>
+                        </div>
+                        <div class="bg-slate-900 border border-blue-500/40 rounded-2xl px-4 py-3 flex items-center gap-3">
+                            <i class="fas fa-fan text-yellow-400"></i>
+                            <span class="font-bold text-sm text-gray-100">Heating &amp; A/C (HVAC)</span>
+                        </div>
+                        <div class="bg-slate-900 border border-blue-500/40 rounded-2xl px-4 py-3 flex items-center gap-3">
+                            <i class="fas fa-tachometer-alt text-yellow-400"></i>
+                            <span class="font-bold text-sm text-gray-100">Drivetrains &amp; Axles</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Car Section: 2013 Toyota Camry -->
+    <section id="car" class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <div class="inline-block bg-orange-100 text-orange-700 px-5 py-1.5 rounded-full text-xs sm:text-sm font-black uppercase tracking-widest mb-4">
+                    2013 Toyota Camry
+                </div>
+                <h2 class="heading-font text-4xl sm:text-5xl text-orange-600 uppercase">Proud of My "New" Wheels!</h2>
+                <p class="text-xl text-gray-600 font-medium italic mt-3 max-w-2xl mx-auto">
+                    My 2013 Toyota Camry—clean, reliable, and ready for the road (and with my ASE Maintenance &amp; Light Repair certification, I can keep it running strong).
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
+                <div class="bg-gray-50 p-4 rounded-[40px] shadow-xl border-b-8 border-orange-500 card-hover">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 bg-gray-200">
+                        <img src="assets/images/camry_1.jpg" alt="Jack Closner standing proudly next to his black 2013 Toyota Camry" width="1200" height="1600" loading="lazy" class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="px-2 pb-2">
+                        <h3 class="heading-font text-xl text-gray-900 uppercase">2013 Toyota Camry</h3>
+                        <p class="text-gray-600 font-medium italic text-sm mt-1">Proud of my "new" wheels! Sleek black sedan ready for every mile ahead.</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 p-4 rounded-[40px] shadow-xl border-b-8 border-blue-900 card-hover">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-4 bg-gray-200">
+                        <img src="assets/images/camry_2.jpg" alt="Jack Closner smiling behind the driver door of his 2013 Toyota Camry" width="1200" height="1600" loading="lazy" class="w-full h-full object-cover object-center">
+                    </div>
+                    <div class="px-2 pb-2">
+                        <h3 class="heading-font text-xl text-gray-900 uppercase">Keys in Hand</h3>
+                        <p class="text-gray-600 font-medium italic text-sm mt-1">Nothing beats getting behind the wheel of your own ride.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bio Section -->
+    <section id="about" class="py-24 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
                 <div class="space-y-8">
                     <h2 class="heading-font text-5xl text-orange-600">MY STORY</h2>
                     <div class="space-y-6 text-xl leading-relaxed text-gray-700">
                         <p>
-                            I'm a senior at <strong><a href="https://bchs.bryanisd.org/" target="_blank" class="text-orange-600 underline">Bryan Collegiate High School</a></strong>. Getting Student of the Month was a major goal of mine, and it reflects how I approach everything: with 100% energy.
+                            I've graduated and earned my <strong>ASE Entry-Level Automobile Maintenance and Light Repair</strong> certification. It reflects how I approach everything I take on: with 100% energy and hands-on focus.
                         </p>
                         <p>
-                            When I'm not studying, I'm usually at <strong>Texas A&M football games</strong> with friends, cheering on the Aggies, or keeping up with my favorite NFL team, the <strong>Baltimore Ravens</strong>.
+                            When I'm not turning wrenches or out exploring, I'm usually at <strong>Texas A&amp;M football games</strong> cheering on the Aggies, or keeping up with my favorite NFL team, the <strong>Baltimore Ravens</strong>.
                         </p>
                     </div>
-                    <div class="flex gap-4">
-                        <div class="w-1/2 rounded-3xl overflow-hidden shadow-lg border-2 border-gray-100">
-                            <img src="assets/images/football.jpeg" alt="Aggie Game" class="w-full h-48 object-cover object-top">
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 items-start">
+                    <div class="bg-white p-3 rounded-3xl shadow-xl border-2 border-gray-100 card-hover">
+                        <div class="aspect-[4/3] rounded-2xl overflow-hidden">
+                            <img src="assets/images/football.jpeg" alt="Cheering at a Texas A&M Aggies football game" loading="lazy" class="w-full h-full object-cover object-center">
                         </div>
-                        <div class="w-1/2 rounded-3xl overflow-hidden shadow-lg border-2 border-gray-100">
-                            <img src="assets/images/gingerbread.jpeg" alt="Gingerbread Win" class="w-full h-48 object-cover object-top">
+                        <p class="font-bold text-gray-700 text-sm italic mt-3 px-2">Kyle Field • Aggie Football</p>
+                    </div>
+                    <div class="bg-white p-3 rounded-3xl shadow-xl border-2 border-gray-100 card-hover">
+                        <div class="aspect-[3/4] rounded-2xl overflow-hidden">
+                            <img src="assets/images/gingerbread.jpeg" alt="Gingerbread contest fun" loading="lazy" class="w-full h-full object-cover object-center">
                         </div>
+                        <p class="font-bold text-gray-700 text-sm italic mt-3 px-2">Always up for a challenge</p>
                     </div>
                 </div>
             </div>
@@ -114,40 +215,49 @@
                 <p class="text-2xl italic text-gray-400">"If it's in the creek or the trailer, I'm catching it."</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
                 <!-- Snake -->
                 <div class="bg-gray-800 p-4 rounded-[40px] shadow-2xl border-t-8 border-green-500 card-hover">
-                    <div class="h-80 rounded-3xl overflow-hidden mb-6">
-                        <img src="assets/images/snake.jpeg" alt="Caught a Snake" class="w-full h-full object-cover object-top">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-5 bg-gray-950">
+                        <img src="assets/images/snake.jpeg" alt="Caught a Snake" loading="lazy" class="w-full h-full object-cover object-center">
                     </div>
-                    <h3 class="heading-font text-2xl mb-2 text-green-400">The Creek Snake</h3>
-                    <p class="text-gray-400">Caught this guy right in the creek near my house.</p>
+                    <h3 class="heading-font text-xl mb-2 text-green-400">The Creek Snake</h3>
+                    <p class="text-gray-400 text-sm">Caught this guy right in the creek near my house.</p>
                 </div>
 
                 <!-- Armadillo -->
                 <div class="bg-gray-800 p-4 rounded-[40px] shadow-2xl border-t-8 border-orange-500 card-hover">
-                    <div class="h-80 rounded-3xl overflow-hidden mb-6">
-                        <img src="assets/images/armadillo.jpeg" alt="Caught an Armadillo" class="w-full h-full object-cover">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-5 bg-gray-950">
+                        <img src="assets/images/armadillo.jpeg" alt="Caught an Armadillo in a net" loading="lazy" class="w-full h-full object-cover object-center">
                     </div>
-                    <h3 class="heading-font text-2xl mb-2 text-orange-400">Armadillo Relocation</h3>
-                    <p class="text-gray-400">Fast and active—you have to be quick to net one of these!</p>
+                    <h3 class="heading-font text-xl mb-2 text-orange-400">Armadillo Relocation</h3>
+                    <p class="text-gray-400 text-sm">Fast and active—you have to be quick to net one of these!</p>
                 </div>
 
                 <!-- Turtle -->
                 <div class="bg-gray-800 p-4 rounded-[40px] shadow-2xl border-t-8 border-yellow-500 card-hover">
-                    <div class="h-80 rounded-3xl overflow-hidden mb-6">
-                        <img src="assets/images/turtle_caught.jpeg" alt="Caught a Turtle" class="w-full h-full object-cover object-top">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-5 bg-gray-950">
+                        <img src="assets/images/turtle_caught.jpeg" alt="Holding Tony the Turtle" loading="lazy" class="w-full h-full object-cover object-center">
                     </div>
-                    <h3 class="heading-font text-2xl mb-2 text-yellow-400">Tony the Turtle</h3>
-                    <p class="text-gray-400">He's a softshell slider I pulled from the water near home.</p>
+                    <h3 class="heading-font text-xl mb-2 text-yellow-400">Tony the Turtle</h3>
+                    <p class="text-gray-400 text-sm">He's a softshell slider I pulled from the water near home.</p>
+                </div>
+
+                <!-- Fishing with Family -->
+                <div class="bg-gray-800 p-4 rounded-[40px] shadow-2xl border-t-8 border-sky-400 card-hover">
+                    <div class="aspect-[3/4] rounded-3xl overflow-hidden mb-5 bg-gray-950">
+                        <img src="assets/images/fish.jpeg" alt="Fishing with family holding up a small bass" loading="lazy" class="w-full h-full object-cover object-center">
+                    </div>
+                    <h3 class="heading-font text-xl mb-2 text-sky-400">Fishing with Family</h3>
+                    <p class="text-gray-400 text-sm">Reeled in this little bass off the dock while hanging out with family.</p>
                 </div>
             </div>
 
             <div class="mt-12 grid md:grid-cols-2 gap-8">
                 <div class="bg-gray-800 p-8 rounded-[40px] flex items-center gap-8 shadow-2xl border-l-8 border-blue-500">
-                    <img src="assets/images/alligator_gar.jpeg" alt="Alligator Gar" class="w-32 h-32 rounded-2xl object-cover border-2 border-blue-400">
+                    <img src="assets/images/alligator_gar.jpeg" alt="Alligator Gar" loading="lazy" class="w-32 h-32 rounded-2xl object-cover border-2 border-blue-400 flex-shrink-0">
                     <div>
-                        <h4 class="heading-font text-blue-400 text-xl mb-1 text-xs sm:text-lg">ALLIGATOR GAR</h4>
+                        <h4 class="heading-font text-blue-400 text-lg mb-1">ALLIGATOR GAR</h4>
                         <p class="text-gray-400 text-xs sm:text-sm">Spotted at Bass Pro. These fish have actual teeth in them!</p>
                     </div>
                 </div>
@@ -167,7 +277,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid md:grid-cols-2 gap-16 items-center">
                 <div class="order-2 md:order-1 space-y-8">
-                    <h2 class="heading-font text-5xl text-orange-600">FAST & ACTIVE</h2>
+                    <h2 class="heading-font text-5xl text-orange-600">FAST &amp; ACTIVE</h2>
                     <p class="text-2xl text-gray-700 leading-relaxed italic font-bold">
                         "I don't just ride—I go the distance."
                     </p>
@@ -184,44 +294,45 @@
                 </div>
                 <div class="order-1 md:order-2 grid grid-cols-1 gap-6">
                     <div class="rounded-[40px] overflow-hidden shadow-2xl border-4 border-gray-100 h-96">
-                        <img src="assets/images/bicycle.jpeg" alt="My Bicycle" class="w-full h-full object-cover object-top">
+                        <img src="assets/images/bicycle.jpeg" alt="My Bicycle" loading="lazy" class="w-full h-full object-cover object-top">
                     </div>
                     <div class="rounded-[40px] overflow-hidden shadow-2xl border-4 border-gray-100 h-96">
-                        <img src="assets/images/mini_bike.jpeg" alt="Mini Bike at the Farm" class="w-full h-full object-cover">
+                        <img src="assets/images/mini_bike.jpeg" alt="Mini Bike at the Farm" loading="lazy" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Trail Life & Outdoors -->
-    <section class="py-24 bg-orange-600 text-white relative">
+    <!-- Outdoor Adventures -->
+    <section id="adventures" class="py-24 bg-orange-600 text-white relative">
         <div class="max-w-7xl mx-auto px-4">
             <div class="text-center mb-16">
-                <h2 class="heading-font text-5xl uppercase italic tracking-tighter">Trail Life Troop 12</h2>
-                <p class="text-2xl font-bold mt-2 underline decoration-white decoration-4 underline-offset-8">Outdoors, Camping, & Coastal Fishing</p>
+                <h2 class="heading-font text-5xl uppercase italic tracking-tighter">Outdoor Adventures</h2>
+                <p class="text-2xl font-bold mt-2 underline decoration-white decoration-4 underline-offset-8">Outdoors, Camping, &amp; Coastal Fishing</p>
             </div>
 
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-8">
                 <div class="bg-white/10 backdrop-blur p-4 rounded-3xl card-hover h-full">
-                    <img src="assets/images/backpacking.jpeg" alt="Backpacking" class="w-full h-48 object-cover rounded-2xl mb-4 shadow-lg object-top">
-                    <h4 class="heading-font text-[10px] sm:text-sm uppercase mb-2">Adventure Backpacking</h4>
-                    <p class="text-[8px] sm:text-xs opacity-80 font-bold italic">It might look the same everywhere, but the trek is what matters!</p>
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 shadow-lg">
+                        <img src="assets/images/backpacking.jpeg" alt="Backpacking" loading="lazy" class="w-full h-full object-cover object-top">
+                    </div>
+                    <h4 class="heading-font text-sm uppercase mb-2">Adventure Backpacking</h4>
+                    <p class="text-xs opacity-90 font-bold italic">It might look the same everywhere, but the trek is what matters!</p>
                 </div>
                 <div class="bg-white/10 backdrop-blur p-4 rounded-3xl card-hover h-full">
-                    <img src="assets/images/fire.jpeg" alt="Fire Mastery" class="w-full h-48 object-cover rounded-2xl mb-4 shadow-lg object-top">
-                    <h4 class="heading-font text-[10px] sm:text-sm uppercase mb-2">Fire Mastery</h4>
-                    <p class="text-[8px] sm:text-xs opacity-80 font-bold italic">The art of the perfect campfire.</p>
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 shadow-lg">
+                        <img src="assets/images/fire.jpeg" alt="Fire Mastery" loading="lazy" class="w-full h-full object-cover object-top">
+                    </div>
+                    <h4 class="heading-font text-sm uppercase mb-2">Fire Mastery</h4>
+                    <p class="text-xs opacity-90 font-bold italic">The art of the perfect campfire.</p>
                 </div>
                 <div class="bg-white/10 backdrop-blur p-4 rounded-3xl card-hover h-full">
-                    <img src="assets/images/fishing.jpeg" alt="Beach Fishing" class="w-full h-48 object-cover rounded-2xl mb-4 shadow-lg object-top">
-                    <h4 class="heading-font text-[10px] sm:text-sm uppercase mb-2">National Seashore</h4>
-                    <p class="text-[8px] sm:text-xs opacity-80 font-bold italic">Fishing past Port Aransas on the beach.</p>
-                </div>
-                <div class="bg-white/10 backdrop-blur p-4 rounded-3xl card-hover h-full">
-                    <img src="assets/images/fish.jpeg" alt="The Catch" class="w-full h-48 object-cover rounded-2xl mb-4 shadow-lg">
-                    <h4 class="heading-font text-[10px] sm:text-sm uppercase mb-2">The Legacy Catch</h4>
-                    <p class="text-[8px] sm:text-xs opacity-80 font-bold italic">A big bass I caught with my cousins years ago.</p>
+                    <div class="aspect-[4/3] rounded-2xl overflow-hidden mb-4 shadow-lg">
+                        <img src="assets/images/fishing.jpeg" alt="Beach Fishing" loading="lazy" class="w-full h-full object-cover object-top">
+                    </div>
+                    <h4 class="heading-font text-sm uppercase mb-2">National Seashore</h4>
+                    <p class="text-xs opacity-90 font-bold italic">Fishing past Port Aransas on the beach.</p>
                 </div>
             </div>
 
@@ -232,15 +343,14 @@
                         We went on a swamp tour in Louisiana and saw a live alligator! No photo of the gator, but the experience was incredible.
                     </p>
                     <div class="rounded-2xl overflow-hidden h-64 border-4 border-gray-100">
-                        <img src="assets/images/swamp_tour.jpeg" alt="Louisiana Swamp Tour" class="w-full h-full object-cover">
+                        <img src="assets/images/swamp_tour.jpeg" alt="Louisiana Swamp Tour" loading="lazy" class="w-full h-full object-cover">
                     </div>
                 </div>
                 <div class="bg-white p-8 rounded-[40px] text-gray-900 shadow-2xl text-center">
                     <h3 class="heading-font text-2xl text-orange-600 mb-6 uppercase tracking-tighter italic">I was on the news once</h3>
-                    <p class="text-lg italic font-bold text-gray-500 mb-6 underline">Troop 12 at Colorado Bend State Park</p>
-                    <a href="https://www.kbtx.com/2021/07/08/rustys-summer-road-trip-colorado-bend-state-park/" target="_blank" class="aspect-video bg-gray-900 rounded-3xl flex flex-col items-center justify-center border-4 border-orange-200 hover:border-orange-500 transition-colors group block relative overflow-hidden">
-                        <!-- Use news_trail_life.png as the thumbnail -->
-                        <img src="assets/images/news_trail_life.png" alt="News Clip Thumbnail" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity">
+                    <p class="text-lg italic font-bold text-gray-500 mb-6 underline">Colorado Bend State Park</p>
+                    <a href="https://www.kbtx.com/2021/07/08/rustys-summer-road-trip-colorado-bend-state-park/" target="_blank" rel="noopener noreferrer" class="aspect-video bg-gray-900 rounded-3xl flex flex-col items-center justify-center border-4 border-orange-200 hover:border-orange-500 transition-colors group block relative overflow-hidden">
+                        <img src="assets/images/news_trail_life.png" alt="News Clip Thumbnail" loading="lazy" class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:opacity-40 transition-opacity">
                         <div class="relative z-10 text-center">
                             <i class="fas fa-play-circle text-6xl text-orange-500 mb-4 group-hover:scale-110 transition-transform"></i>
                             <p class="text-white text-[10px] sm:text-xs font-black tracking-widest uppercase bg-black/50 px-4 py-2 rounded-full">Watch KBTX News Clip</p>
@@ -255,73 +365,77 @@
     <section id="travel" class="py-24 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <h2 class="heading-font text-5xl text-center text-orange-600 mb-16 underline decoration-yellow-400 decoration-8 underline-offset-8 uppercase tracking-tighter">Explorations</h2>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Arches -->
-                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-orange-500 card-hover group h-full">
-                    <div class="h-64 overflow-hidden relative">
-                        <img src="assets/images/arches.jpeg" alt="Arches Adventure" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+
+            <!-- Row 1: Portrait Adventure Photos (full 3:4 height so people & cave entrance are fully visible) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <!-- Arches / High Adventure Trek -->
+                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-orange-500 card-hover group h-full flex flex-col">
+                    <div class="aspect-[3/4] overflow-hidden relative bg-gray-900">
+                        <img src="assets/images/arches.jpeg" alt="High Adventure Trek in a red rock slot canyon" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute bottom-4 left-4 bg-orange-500 text-white px-4 py-1 rounded-full text-[10px] font-black uppercase">Arches / Zion</div>
                     </div>
                     <div class="p-6">
                         <h3 class="heading-font text-lg mb-2 uppercase italic">High Adventure Trek</h3>
-                        <p class="text-gray-500 italic text-sm font-medium italic underline decoration-orange-200">The West's most iconic landscapes.</p>
+                        <p class="text-gray-500 italic text-sm font-medium underline decoration-orange-200">The West's most iconic landscapes.</p>
                     </div>
                 </div>
 
                 <!-- Big Bend Creek -->
-                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-blue-500 card-hover group h-full">
-                    <div class="h-64 overflow-hidden relative">
-                        <img src="assets/images/big_bend_creek.jpeg" alt="Big Bend Creek" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-blue-500 card-hover group h-full flex flex-col">
+                    <div class="aspect-[3/4] overflow-hidden relative bg-gray-900">
+                        <img src="assets/images/big_bend_creek.jpeg" alt="Big Bend Creek Scouting" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute bottom-4 left-4 bg-blue-500 text-white px-4 py-1 rounded-full text-[10px] font-black uppercase">Big Bend</div>
                     </div>
                     <div class="p-6">
                         <h3 class="heading-font text-lg mb-2 uppercase italic">Creek Scouting</h3>
-                        <p class="text-gray-500 italic text-sm font-medium italic underline decoration-blue-200">Finding hidden waters in the desert.</p>
+                        <p class="text-gray-500 italic text-sm font-medium underline decoration-blue-200">Finding hidden waters in the desert.</p>
                     </div>
                 </div>
 
-                <!-- Cave -->
-                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-gray-800 card-hover group h-full">
-                    <div class="h-64 overflow-hidden relative">
-                        <img src="assets/images/cave.jpeg" alt="Cave Exploration" class="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700">
+                <!-- Cave / Underground World -->
+                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-gray-800 card-hover group h-full flex flex-col">
+                    <div class="aspect-[3/4] overflow-hidden relative bg-gray-900">
+                        <img src="assets/images/cave.jpeg" alt="Cave Exploration at the limestone cave entrance" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute bottom-4 left-4 bg-gray-800 text-white px-4 py-1 rounded-full text-[10px] font-black uppercase">Deep Caving</div>
                     </div>
                     <div class="p-6">
                         <h3 class="heading-font text-lg mb-2 uppercase italic">Underground World</h3>
-                        <p class="text-gray-500 italic text-sm font-medium italic underline decoration-gray-300">Descending into the dark.</p>
+                        <p class="text-gray-500 italic text-sm font-medium underline decoration-gray-300">Descending into the dark.</p>
                     </div>
                 </div>
+            </div>
 
+            <!-- Row 2: Landscape Photos & Favorite Park -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Big Bend Glamping -->
-                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-purple-500 card-hover group h-full">
-                    <div class="h-64 overflow-hidden relative">
-                        <img src="assets/images/big_bend_glamping.jpeg" alt="Glamping" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-purple-500 card-hover group h-full flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden relative bg-gray-900">
+                        <img src="assets/images/big_bend_glamping.jpeg" alt="Glamping Views" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute bottom-4 left-4 bg-purple-500 text-white px-4 py-1 rounded-full text-[10px] font-black uppercase">Adventure Base</div>
                     </div>
                     <div class="p-6">
                         <h3 class="heading-font text-lg mb-2 uppercase italic">Glamping Views</h3>
-                        <p class="text-gray-500 italic text-sm font-medium italic underline decoration-purple-200">Relaxing before the next trek.</p>
+                        <p class="text-gray-500 italic text-sm font-medium underline decoration-purple-200">Relaxing before the next trek.</p>
                     </div>
                 </div>
 
                 <!-- Garner (Official Link) -->
                 <div class="bg-orange-600 rounded-[40px] shadow-xl overflow-hidden border-4 border-yellow-400 p-8 flex flex-col justify-center items-center text-center group card-hover">
                     <h3 class="heading-font text-2xl text-white mb-4 uppercase">Garner State Park</h3>
-                    <p class="text-white opacity-80 font-bold italic mb-6">My absolute favorite park of all time!</p>
-                    <a href="https://tpwd.texas.gov/state-parks/garner" target="_blank" class="bg-white text-orange-600 px-6 py-2 rounded-full font-black uppercase text-[10px] shadow-lg group-hover:scale-110 transition-transform">Visit TPWD →</a>
+                    <p class="text-white opacity-90 font-bold italic mb-6">My absolute favorite park of all time!</p>
+                    <a href="https://tpwd.texas.gov/state-parks/garner" target="_blank" rel="noopener noreferrer" class="bg-white text-orange-600 px-6 py-2 rounded-full font-black uppercase text-[10px] shadow-lg group-hover:scale-110 transition-transform">Visit TPWD →</a>
                 </div>
 
                 <!-- Fun / Jubilee -->
-                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-blue-400 card-hover group h-full">
-                    <div class="h-64 overflow-hidden relative">
-                        <img src="assets/images/jubilee.jpeg" alt="Dog Fun" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                <div class="bg-white rounded-[40px] shadow-xl overflow-hidden border-b-8 border-blue-400 card-hover group h-full flex flex-col">
+                    <div class="aspect-[4/3] overflow-hidden relative bg-gray-900">
+                        <img src="assets/images/jubilee.jpeg" alt="Jubilee the dog and fries" loading="lazy" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700">
                         <div class="absolute top-4 right-4 bg-blue-400 text-white p-3 rounded-full shadow-lg">
                             <i class="fas fa-dog"></i>
                         </div>
                     </div>
                     <div class="p-6">
-                        <h3 class="heading-font text-lg mb-2 italic">Jubilee & Fries</h3>
+                        <h3 class="heading-font text-lg mb-2 italic">Jubilee &amp; Fries</h3>
                         <p class="text-gray-500 italic text-sm font-medium">Life is better with a dog and some fries.</p>
                     </div>
                 </div>
@@ -335,7 +449,7 @@
             <i class="fas fa-truck-pickup text-[300px]"></i>
         </div>
         <div class="max-w-7xl mx-auto px-4 text-center relative z-10">
-            <h2 class="heading-font text-4xl mb-6 italic tracking-widest text-orange-500 uppercase tracking-[0.2em]">The Ultimate Goal</h2>
+            <h2 class="heading-font text-4xl mb-6 italic text-orange-500 uppercase tracking-[0.2em]">The Ultimate Goal</h2>
             <p class="text-6xl md:text-9xl font-black mb-4 tracking-tighter text-shadow">RAM 2500</p>
             <div class="inline-block border-2 border-gray-600 px-8 py-3 rounded-full">
                 <p class="text-xl md:text-2xl font-bold text-gray-400 uppercase tracking-[0.3em]">Jet Black • 4WD • Heavy Duty</p>
@@ -347,12 +461,12 @@
     <footer id="contact" class="bg-white py-16 border-t-8 border-orange-500">
         <div class="max-w-7xl mx-auto px-4 text-center">
             <div class="flex justify-center space-x-12 mb-10 text-4xl text-orange-500">
-                <a href="#" class="hover:scale-125 transition-transform"><i class="fab fa-instagram"></i></a>
-                <a href="#" class="hover:scale-125 transition-transform"><i class="fab fa-snapchat"></i></a>
-                <a href="#" class="hover:scale-125 transition-transform"><i class="fas fa-envelope"></i></a>
+                <a href="#" aria-label="Instagram" class="hover:scale-125 transition-transform"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Snapchat" class="hover:scale-125 transition-transform"><i class="fab fa-snapchat"></i></a>
+                <a href="#" aria-label="Email" class="hover:scale-125 transition-transform"><i class="fas fa-envelope"></i></a>
             </div>
             <p class="font-black text-gray-800 tracking-widest uppercase text-xl italic">© 2026 Jack Closner</p>
-            <p class="text-xs text-gray-400 mt-4 uppercase font-bold tracking-[0.5em]">Fast • Active • Energetic</p>
+            <p class="text-xs text-gray-400 mt-4 uppercase font-bold tracking-[0.5em]">ASE Certified • Fast • Active • Energetic</p>
         </div>
     </footer>
 

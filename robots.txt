@@ -1,3 +1,74 @@
+# Allow traditional search engines and major AI search/assistant crawlers
+User-agent: Googlebot
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: bingbot
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: Applebot
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
 User-agent: *
 Allow: /
+Disallow: /staging/
+Disallow: /test/
+Disallow: /drafts/
+
 Sitemap: https://jackclosner.com/sitemap.xml
